@@ -1,25 +1,32 @@
-# Godot 4.2+ specific ignores
-~*.dll
-
 # Godot 4+ specific ignores
 .godot/
-.nomedia
+/android/
 
-# Godot-specific ignores
-.import/
+# Godot export & generated files
 export.cfg
 export_credentials.cfg
+*.translation
 *.tmp
 
-# Imported translations (automatically generated from CSV files)
-*.translation
-
-# Mono-specific ignores
+# .NET / Mono
 .mono/
 data_*/
 mono_crash.*.json
 
-# Export outputs
+# Export / build outputs
+*.pck
 *.exe
-# Uncomment if your project does not version PCK files as runtime dependencies.
-# *.pck
+*.dmg
+
+# macOS
+.DS_Store
+._*
+.AppleDouble
+
+# IDE / editor temp files
+.idea/
+*.swp
+*~
+
+# Local MCP client config (shared template: addons/godot_mcp_toolkit/.mcp.json.template)
+.mcp.json
